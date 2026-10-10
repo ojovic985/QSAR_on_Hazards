@@ -1,10 +1,10 @@
 # QSAR_on_Hazards
 This Repository contains code and datasets for predicting Hazard Classes and Hazard Banding
 
-At the moment, the Repository contains two folders, each related to GCN codes on X data (standardized SMILES) and Y data (Hazard Bands) in two separate CSV files. The Python code calls them accordingly. Each Python script represents a separate attempt/design/architecture/loss function for the corresponding dataset. The results for all these codes have already been obtained. The question currently is whether a new proposed code is possible to increase predictive performance.
+The Repository contains data, results, and code for two databases (ECHA and PubChem) on the prediction of hazard classes (GHS), unique H-code statements for hazard banding, and hazard bands for four endpoints (eye, inhalation, skin local, and skin systemic). The codes for each database regard database curation, obtaining input (entries and variables) for machine learning (ML) and deep learning (DL), and ML and DL algorithms. For ECHA, all input data are already here, while for PubChem the input file has to be downloaded from PubChem (GHS data, as it has more than 500 MB, and descriptor&fingerprint generation would result in a more than 5 GB file). So the code for obtaining independent and target variables has to be carefully followed according to the codes, at least for XGBoost codes of PubChem databases. For deep learning codes, a subfolder (GineConv) contain full inputs (with standardized smiles) even for PubChem. 
 
-See GCN_current_documented_QSAR_predictive_performances_Table_08_09_2026.docx to view current results on GCN.
+These codes reproduce results in the Word file "Current_documented_QSAR_predictive_performances_Table_09_10_2026.docx", for the study "Complementary machine-learning approaches for screening-oriented prediction of chemical hazard bands." Each important result in the Word file is labeled with the corresponding code that reproduces it.
 
-Update 09/092026 at 16:25, to include +/- 1 ordinal band category accuracy 7 bal. acc., 
-for Two-stage script, run: python3 Two_stage_GCN_PubChem_update_report_metrics.py Confusion_matrices.csv Two_stage_GCN_summary.csv final_updated_summary.csv for
-for other PubChem scripts, run: python3 GCN_PubChem_update_report_metrics_2.py PubChem_gcn_evaluation_report_Model_IIf_v6_b256_47_feat_for_skin_local_with_weights.txt output_report_with_metrics_2.txt
+The full study can be reproduced by following both folders (i.e., Databases), in sequential order of codes (1-15) in each folder's README files. Please start studying this repository by reading the README files in each folder. 
+
+All rights reserved.
