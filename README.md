@@ -16,7 +16,7 @@ Three levels of regulatory hazard information are investigated:
 
 The repository implements complementary modelling strategies, including XGBoost models based on molecular descriptors and structural fingerprints, and GINEConv graph neural networks that learn from molecular graph representations. For hazard-band prediction, it also includes both **direct prediction from molecular structure** and **indirect prediction**, in which H-statement groups are predicted first and then mapped to hazard bands using the established banding rules.
 
-By bringing these tasks together, the study examines where structure-based prediction can support chemical screening and prioritisation, how performance varies with regulatory target specificity, and how predictions can be interpreted alongside model applicability and uncertainty analyses.
+By bringing these tasks together, the study examines where structure-based prediction can support chemical screening and prioritisation, how performance varies with regulatory target specificity, and how predictions can be interpreted alongside model applicability and uncertainty analyses. Notably, the repository includes workflows for characterizing the statistical synergy between structural applicability domains and out-of-fold Mondrian conformal prediction efficiency bounds.
 
 **The intended use is screening and prioritisation, not replacement of regulatory classification or expert chemical-hazard assessment.**
 
@@ -29,9 +29,9 @@ The workflows cover:
 1. Database curation and preparation of chemical structures.
 2. Construction of target variables for hazard classes, H-statement groups, and hazard bands.
 3. Generation and preparation of molecular descriptors, fingerprints, and graph representations.
-4. Training and evaluation of ML and DL models.
-5. Direct and indirect hazard-band prediction.
-6. Applicability-domain and prediction-uncertainty analyses.
+4. Training and evaluation of ML and DL models under class-imbalance constraints.
+5. Direct, indirect, and ordinal hazard-band prediction layers.
+6. Unified applicability-domain and Mondrian cross-conformal prediction uncertainty analyses.
 7. Generation of performance results documented in the accompanying study.
 
 Each database folder contains its own `README.md`, which describes the relevant inputs, scripts, and execution order.
@@ -76,4 +76,14 @@ Add the final publication details or a persistent preprint DOI here when availab
 
 ## Licence and reuse
 
+The curated chemical hazard data provided in this repository is derived from public datasets:
+
+1. **PubChem:** Hosted by the National Institutes of Health (NIH).
+   * *Citation:* Kim, S., Chen, J., Cheng, T., Gindulyte, A., He, J., He, S., Li, Q., Shoemaker, B. A., Thiessen, P. A., Yu, B., Zaslavsky, L., Zhang, J., & Bolton, E. E. (2025). PubChem 2025 update. *Nucleic Acids Research*, 53(D1), D1516–D1525. https://doi.org
+2. **ECHA:** Source: European Chemicals Agency, https://echa.europa.eu/
+
+### Disclaimer
+In accordance with the ECHA Legal Notice, the user acknowledges that the European Chemicals Agency (ECHA) accepts no responsibility and/or liability for any use made of the information, documents, or data hosted in this repository. The structural curation, hazard banding mappings, and processed configurations provided here are the sole responsibility of the repository authors.
+
 Please consult the repository's licence and the terms associated with the included datasets before reusing or redistributing the code or data. If no licence has yet been selected, one should be added before public release so that the permitted uses are explicit.
+
