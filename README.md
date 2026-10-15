@@ -79,7 +79,7 @@ Add the final publication details or a persistent preprint DOI here when availab
 The curated chemical hazard data provided in this repository is derived from public datasets:
 
 1. **PubChem:** Hosted by the National Institutes of Health (NIH).
-   * *Citation:* Kim, S., Chen, J., Cheng, T., Gindulyte, A., He, J., He, S., Li, Q., Shoemaker, B. A., Thiessen, P. A., Yu, B., Zaslavsky, L., Zhang, J., & Bolton, E. E. (2025). PubChem 2025 update. *Nucleic Acids Research*, 53(D1), D1516–D1525. https://doi.org
+   * *Citation:* Kim, S., Chen, J., Cheng, T., Gindulyte, A., He, J., He, S., Li, Q., Shoemaker, B. A., Thiessen, P. A., Yu, B., Zaslavsky, L., Zhang, J., & Bolton, E. E. (2025). PubChem 2025 update. *Nucleic Acids Research*, 53(D1), D1516–D1525.
 2. **ECHA:** Source: European Chemicals Agency, https://echa.europa.eu/
 
 ### Disclaimer
